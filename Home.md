@@ -1,7 +1,5 @@
 Welcome to the proto-model wiki!
 
-Welcome to the proto-model wiki!
-
 
 # Football Analytics Project
 
